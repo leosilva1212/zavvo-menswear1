@@ -1,0 +1,17 @@
+{
+  "name": "zavvo-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js/Express/SQLite para o sistema Zavvo Menswear (estoque, vendas, gastos, clientes e usuarios)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.21.2"
+  }
+}
